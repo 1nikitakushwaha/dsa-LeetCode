@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0040-combination-sum-ii) |
+| [0055-jump-game](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0079-word-search) |
@@ -120,11 +121,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0055-jump-game) |
 | [0131-palindrome-partitioning](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0410-split-array-largest-sum) |
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0605-can-place-flowers) |
