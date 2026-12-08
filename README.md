@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0206-reverse-linked-list) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0146-lru-cache) |
 | [0205-isomorphic-strings](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0242-valid-anagram) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0155-min-stack) |
 ## Monotonic Stack
 |  |
@@ -318,4 +321,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0455-assign-cookies) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
