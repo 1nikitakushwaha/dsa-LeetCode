@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1903-largest-odd-number-in-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## String
 |  |
 | ------- |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1903-largest-odd-number-in-string](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1903-largest-odd-number-in-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Database
 |  |
 | ------- |
@@ -329,4 +331,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0146-lru-cache) |
+## Enumeration
+|  |
+| ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 <!---LeetCode Topics End-->
