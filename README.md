@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1539-kth-missing-positive-number) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1929-concatenation-of-array](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0055-jump-game) |
 | [0131-palindrome-partitioning](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0410-split-array-largest-sum) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 ## Greedy
 |  |
 | ------- |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0860-lemonade-change) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1903-largest-odd-number-in-string](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## String
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1903-largest-odd-number-in-string](https://github.com/1nikitakushwaha/dsa-LeetCode/tree/master/1903-largest-odd-number-in-string) |
